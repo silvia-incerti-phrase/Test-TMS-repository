@@ -1,0 +1,20 @@
+{
+  "notifications": {
+    "one": "Hai {count} nuova notifica.",
+    "other": "Hai {count} nuove notifiche."
+  },
+  "comments": {
+    "one": "{count} persona ha commentato il tuo post.",
+    "other": "{count} persone hanno commentato il tuo post."
+  },
+  "tasks": {
+    "zero": "Non hai più attività.",
+    "one": "Ti è rimasta {count} attività.",
+    "other": "Ti sono rimaste {count} attività."
+  },
+  "likes": {
+    "zero": "A nessuno è ancora piaciuto questo contenuto.",
+    "one": "Hai {count} \"mi piace\".",
+    "other": "Hai {count} \"mi piace\"."
+  }
+}

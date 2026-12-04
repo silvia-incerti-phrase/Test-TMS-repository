@@ -1,0 +1,20 @@
+{
+  "notifications": {
+    "one": "Sie haben {count} neue Benachrichtigung.",
+    "other": "Sie haben {count} neue Benachrichtigungen."
+  },
+  "comments": {
+    "one": "{count} Person hat auf deinen Beitrag kommentiert.",
+    "other": "{count} Leute haben auf deinen Beitrag kommentiert."
+  },
+  "tasks": {
+    "zero": "Sie haben keine Aufgaben mehr.",
+    "one": "Sie haben {count} Aufgabe übrig.",
+    "other": "Sie haben {count} Aufgaben übrig."
+  },
+  "likes": {
+    "zero": "Niemand mochte diesen Inhalt noch.",
+    "one": "Du hast {count} gemocht.",
+    "other": "Sie haben {count} Likes."
+  }
+}
