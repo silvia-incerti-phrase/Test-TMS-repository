@@ -1,0 +1,15 @@
+{
+  "notifications": {
+    "one": "You have {count} new notification.",
+    "other": "You have {count} new notifications."
+  },
+  "comments": {
+    "one": "{count} person commented on your post.",
+    "other": "{count} people commented on your post."
+  },
+  "tasks": {
+    "zero": "You have no tasks left.",
+    "one": "You have {count} task left.",
+    "other": "You have {count} tasks left."
+  }
+}
