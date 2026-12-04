@@ -11,5 +11,10 @@
     "zero": "You have no tasks left.",
     "one": "You have {count} task left.",
     "other": "You have {count} tasks left."
+  },
+  "likes": {
+    "zero": "Nobody liked this content yet.",
+    "one": "You have {count} like.",
+    "other": "You have {count} likes."
   }
 }
